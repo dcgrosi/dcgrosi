@@ -39,3 +39,16 @@ Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0
 [GroUniversalformel – Ein modularer Arbeitsrahmen für zulässige Berechnungen, Erhaltung und endliche Minimierung](https://doi.org/10.5281/zenodo.25754389) · Zenodo-Bericht, 29.12.2026, CC BY 4.0. [Mathematische Quellen und Geltungsgrenzen](https://github.com/dcgrosi/GroTeckMathe/blob/main/Millennium/Universalformel.md). Forschungsbericht, nicht begutachteter Beweis einer universellen Lösungsmethode oder eines Millenniumsproblems.
 
 29.12.2026	GroUniversalformel – veröffentlichter Forschungsbericht	Navi	GroTeck	Publikationsverweis
+
+
+## GroTube84 – öffentliche Medienwege
+
+[Zum Kanal GroTube84](https://www.youtube.com/@grotube84). Thematische Einstiege, anhand der öffentlichen Titel am 29.12.2026 abgeglichen:
+
+- [GroTeck](https://www.youtube.com/watch?v=o50qx6tSC3U) → [Hausmeisterservice](https://groteck.de/).
+- [Buchhaltung – Ordnerablage](https://www.youtube.com/watch?v=-VLYMDd7BsU) → betriebliche Belegablage; keine Steuerberatung.
+- [Sunnys Gegendarstellung – Bürosoftware ohne Software](https://www.youtube.com/watch?v=HnQcgWLceRk) und [KiBi Spezial](https://www.youtube.com/watch?v=PiC8CMa4BCY) → [GroTeck für jeden](https://github.com/dcgrosi/GroTeckFuerJeden), Koordination und Mikro-Konzept.
+- [Irgendwas mit Mathe](https://www.youtube.com/watch?v=xHpFi3FL96o) und [Ohne zwei keine drei](https://www.youtube.com/watch?v=hKW_EcTVKFE) → [GroTeckMathe](https://github.com/dcgrosi/GroTeckMathe) und [Forschungsbericht](https://doi.org/10.5281/zenodo.25754389).
+- [Der kleine lebende Algorithmus](https://www.youtube.com/watch?v=TanzExTV7CU) und [Märchenstunde](https://www.youtube.com/watch?v=SKmNtRturw0) → kreativer Lernzugang; verwandtes Entwicklungsprojekt [Buchstabenwelt](https://github.com/dcgrosi/Buchstabenwelt). Kein Nachweis identischer Inhalte.
+
+Die Medienwege verbinden Erklärungen mit den veröffentlichten Unterlagen; Videotitel sind keine technischen oder mathematischen Nachweise. [Zurück zum Profil](https://github.com/dcgrosi) · [ORCID](https://orcid.org/0009-0001-0727-9505).
