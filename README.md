@@ -15,7 +15,7 @@ Bei meinen [Leistungspaketen](https://groteck.de/#objektbetreuung) baut Komfort 
 | Projekt | Was du dort findest |
 |---|---|
 | [GroTeck für jeden](https://github.com/dcgrosi/GroTeckFuerJeden) | Wie sich das Modulprinzip auf andere Betriebe übertragen lässt |
-| [Denki 2.0](https://github.com/dcgrosi/Denki-App) | Lokale KI für Windows · Prüfung offen, vorerst nicht ausführen |
+| [Denki](https://github.com/dcgrosi/Denki-App) | Lokale KI für Windows · Prüfung offen, vorerst nicht ausführen |
 | [GroTest](https://github.com/dcgrosi/GroTest) | Versuche mit GroCode und ausführbare Gegenproben |
 | [GroTeckMathe](https://github.com/dcgrosi/GroTeckMathe) | Mathematische Modelle, Beweise und offene Fragen |
 | [GroWissen](https://github.com/dcgrosi/GroTeckMathe/tree/main/GroWissen) | 27 Fachbereiche und 351 Fachpaare im Forschungsregister |
