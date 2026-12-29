@@ -2,7 +2,7 @@
 
 **Von der Glühbirne bis zur KI-Architektur.**
 
-Ich bin Dennis C. Großer, Metallgestalter und Gründer von [GroTeck Hausservice](https://groteck.de/). Mein Hausmeisterservice ist das Oberunternehmen und der Ursprung meiner eigenen Projekte hier auf GitHub.
+Ich bin Dennis C. Großer, Metallgestalter und Gründer von [GroTeck Hausservice](https://groteck.de/). Mein Hausmeisterservice ist der betriebliche Ursprung und Auftraggeber meiner eigenen GroTeck-Projekte.
 
 Alles fing mit einer Frage aus dem Arbeitsalltag an. Wie bekomme ich vom ersten Auftrag bis zur Abrechnung eine Bürosoftware, die zu meinem Betrieb passt? Daraus entstand der Entwicklungsauftrag an GroTeck KiBi Spezial.
 
