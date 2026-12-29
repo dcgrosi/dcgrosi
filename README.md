@@ -1,5 +1,8 @@
 # GroTeck Hausservice
 
+![GroTeck – Dennis C. Großer](GroTeck-Vorschau.png)
+
+
 **Von der Glühbirne bis zur KI-Architektur.**
 
 Ich bin Dennis C. Großer, Metallgestalter. Am **01.09.2026** habe ich den [GroTeck Hausmeisterservice](https://groteck.de/) gegründet. Mein Hausmeisterservice ist der betriebliche Ursprung und Auftraggeber meiner eigenen GroTeck-Projekte.
