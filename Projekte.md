@@ -17,7 +17,8 @@ Ein Schlüssel fehlt. Welche Leistungen sind betroffen? Die [Leistungspakete](ht
 | Wo gibt es Versuche mit GroCode? | [GroTest](https://github.com/dcgrosi/GroTest) | Experimentelle Prüfstände |
 | Wie weit ist die lokale KI? | [Denki für Windows](https://github.com/dcgrosi/Denki-App) | Sicherheitsprüfung offen. Vorerst nicht ausführen. |
 | Was lässt sich auf andere Betriebe übertragen? | [GroTeck für jeden](https://github.com/dcgrosi/GroTeckFuerJeden) | Mikro-Franchise in Entwicklung |
-
+| Wie dokumentiert GroTeck das Netzwerk eines Standorts? | [Wifi](https://github.com/dcgrosi/Wifi) | Übersicht zu WLAN, Router und Netzwerkplan |
+| Wie lassen sich Rätsel aus verschiedenen Fachgebieten vergleichen? | [GroRätsel](https://github.com/dcgrosi/GroR-tzel) | Gemeinsame Grundsprache mit geprüften Teilantworten und offenen Fragen |
 | Wo ist das frühe Lern- und Leseprojekt? | [Buchstabenwelt](https://github.com/dcgrosi/Buchstabenwelt) | Historischer Originalquellstand Buchstabenwald, 26 Dateien; Logiktest bestanden, Browser- und Datenschutzprüfung offen. |
 | Welche endliche Fehlerkorrektur wurde untersucht? | [72er-Code – Linienanschluss und Fehlerkorrektur](https://github.com/dcgrosi/GroTeckMathe/blob/fc853921e9e05cf42691d69ef9c2d08dea22806d/GroTeckRaetsel/Alle-Faeden-Fehlerkorrektur.md) | Endlicher Modelltest, kein neuer Lean-Beweis oder allgemeiner Sicherheitsnachweis. |
 
