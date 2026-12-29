@@ -15,7 +15,7 @@ Ein Schlüssel fehlt. Welche Leistungen sind betroffen? Die [Leistungspakete](ht
 | Wie erkennt man vertauschte Fragen? | [Selbstprüfung](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroWissen/Selbstpruefung.md) | Registerprüfung für 351 Fachpaare |
 | Welche Mathematik lässt sich nachprüfen? | [Forschungsregister](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsregister.md) und [Prüfanleitung](https://github.com/dcgrosi/GroTeckMathe/blob/main/Nachpruefen.md) | Aussagen gelten im jeweiligen Modell. |
 | Wo gibt es Versuche mit GroCode? | [GroTest](https://github.com/dcgrosi/GroTest) | Experimentelle Prüfstände |
-| Wie weit ist die lokale KI? | [Denki 2.0 für Windows](https://github.com/dcgrosi/Denki-App) | Sicherheitsprüfung offen. Vorerst nicht ausführen. |
+| Wie weit ist die lokale KI? | [Denki für Windows](https://github.com/dcgrosi/Denki-App) | Sicherheitsprüfung offen. Vorerst nicht ausführen. |
 | Was lässt sich auf andere Betriebe übertragen? | [GroTeck für jeden](https://github.com/dcgrosi/GroTeckFuerJeden) | Mikro-Franchise in Entwicklung |
 
 ## Was intern bleibt
