@@ -67,3 +67,8 @@ Die Medienwege verbinden Erklärungen mit den veröffentlichten Unterlagen; Vide
 ## Bücher: persönliche Herkunft und betrieblicher Vertriebsweg
 
 Die Bücher und Forschungsimpulse stammen von Dennis Christian Großer ([ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505)); KI-gestützte Bearbeitung, weitere Beiträge und Fremdquellen werden je Werk ausgewiesen. [GroTeck Hausmeisterservice](https://groteck.de/) ist der vorgesehene betriebliche Veröffentlichungs- und Vertriebsweg; KiBi Spezial unterstützt die technische Aufbereitung. Das ist keine Übertragung persönlicher Urheberschaft und keine Freigabe sämtlicher Buchentwürfe. Der [veröffentlichte Forschungsbericht](https://doi.org/10.5281/zenodo.25754389) ist bereits öffentlich zugänglich. Weitere Werke, Verkauf, Preise und Rechte je Ausgabe gesondert prüfen.
+
+
+## KiBi Märchenwelt – Geschichten zum Staunen
+
+Kreativer Entwicklungszweig von Dennis Christian Großer (GroTeck Hausmeisterservice / KiBi Spezial), entstanden aus seinem eigenen Werdegang. Öffentliche Beispiele: [Der kleine lebende Algorithmus](https://www.youtube.com/watch?v=TanzExTV7CU) · [Märchenstunde](https://www.youtube.com/watch?v=SKmNtRturw0) · [GroTube84](https://www.youtube.com/@grotube84). Die Geschichten sind kreative Darstellungen; keine technische oder wissenschaftliche Demonstration. [Buchstabenwelt](https://github.com/dcgrosi/Buchstabenwelt) ist ein verwandter Lernzugang, nicht dieselbe App. Private Originale und weitere Entwürfe bleiben intern.
