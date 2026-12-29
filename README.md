@@ -39,3 +39,8 @@ Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0
 [GroUniversalformel – Ein modularer Arbeitsrahmen für zulässige Berechnungen, Erhaltung und endliche Minimierung](https://doi.org/10.5281/zenodo.25754389) · Zenodo-Bericht, 29.12.2026, CC BY 4.0. [Mathematische Quellen und Geltungsgrenzen](https://github.com/dcgrosi/GroTeckMathe/blob/main/Millennium/Universalformel.md). Forschungsbericht, nicht begutachteter Beweis einer universellen Lösungsmethode oder eines Millenniumsproblems.
 
 29.12.2026	GroUniversalformel – veröffentlichter Forschungsbericht	Navi	GroTeck	Publikationsverweis
+
+
+## Bücher: persönliche Herkunft und betrieblicher Vertriebsweg
+
+Die Bücher und Forschungsimpulse stammen von Dennis Christian Großer ([ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505)); KI-gestützte Bearbeitung, weitere Beiträge und Fremdquellen werden je Werk ausgewiesen. [GroTeck Hausmeisterservice](https://groteck.de/) ist der vorgesehene betriebliche Veröffentlichungs- und Vertriebsweg; KiBi Spezial unterstützt die technische Aufbereitung. Das ist keine Übertragung persönlicher Urheberschaft und keine Freigabe sämtlicher Buchentwürfe. Der [veröffentlichte Forschungsbericht](https://doi.org/10.5281/zenodo.25754389) ist bereits öffentlich zugänglich. Weitere Werke, Verkauf, Preise und Rechte je Ausgabe gesondert prüfen.
