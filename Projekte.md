@@ -81,3 +81,6 @@ Kreativer Entwicklungszweig von Dennis Christian Großer (GroTeck Hausmeisterser
 ## Gemeinsames Arbeitsprinzip
 
 [Zettelkasten-Prinzip](https://github.com/dcgrosi/GroTeckMathe/blob/main/Zettelkasten.md) · [GroUniversalformel](https://github.com/dcgrosi/GroTeckMathe/blob/main/Millennium/Universalformel.md) · [Forschungsregister](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsregister.md). Kleinste sinnvollste Verbindung: ein gemeinsamer Begriff mit Rückwegen, unterschiedliche Voraussetzungen und Prüfergebnisse bleiben erhalten. Öffentliche Quellen und interne Arbeitsunterlagen bleiben getrennt.
+
+
+**Öffentliche Rückwege:** [Dennis Christian Großer – Profil und Ausgangspunkt](https://github.com/dcgrosi/dcgrosi/blob/main/README.md) · [GroTeckMathe – Projektstartseite](https://github.com/dcgrosi/GroTeckMathe/blob/main/README.md). Bereits veröffentlichte Projektwege; keine Änderung privater Freigaben.
