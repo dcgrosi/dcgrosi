@@ -76,3 +76,8 @@ Kreativer Entwicklungszweig von Dennis Christian Großer (GroTeck Hausmeisterser
 
 
 [GroUniversalformel – freigegebener Forschungsverbund](https://github.com/dcgrosi/GroTeckMathe/tree/main/Forschungsverbund): 34 Fachmodule, sieben Millennium-Arbeitsmodule, Satzmatrix, Ketten- und Zweiknotenmodell, reproduzierbare Prüfungen und Box-1-Übersetzungstabelle. Keine allgemeine Lösung eines offenen Millennium-Problems; [Basisbericht DOI](https://doi.org/10.5281/zenodo.25754389) · [ORCID Dennis Christian Großer](https://orcid.org/0009-0001-0727-9505).
+
+
+## Gemeinsames Arbeitsprinzip
+
+[Zettelkasten-Prinzip](https://github.com/dcgrosi/GroTeckMathe/blob/main/Zettelkasten.md) · [GroUniversalformel](https://github.com/dcgrosi/GroTeckMathe/blob/main/Millennium/Universalformel.md) · [Forschungsregister](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsregister.md). Kleinste sinnvollste Verbindung: ein gemeinsamer Begriff mit Rückwegen, unterschiedliche Voraussetzungen und Prüfergebnisse bleiben erhalten. Öffentliche Quellen und interne Arbeitsunterlagen bleiben getrennt.
