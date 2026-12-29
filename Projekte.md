@@ -52,3 +52,8 @@ Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0
 - [Der kleine lebende Algorithmus](https://www.youtube.com/watch?v=TanzExTV7CU) und [Märchenstunde](https://www.youtube.com/watch?v=SKmNtRturw0) → kreativer Lernzugang; verwandtes Entwicklungsprojekt [Buchstabenwelt](https://github.com/dcgrosi/Buchstabenwelt). Kein Nachweis identischer Inhalte.
 
 Die Medienwege verbinden Erklärungen mit den veröffentlichten Unterlagen; Videotitel sind keine technischen oder mathematischen Nachweise. [Zurück zum Profil](https://github.com/dcgrosi) · [ORCID](https://orcid.org/0009-0001-0727-9505).
+
+
+## Wissenschaften und Mathematik
+
+[Wissenschaftsregister: alle 27 historischen Fachkennungen und 351 Paarbezüge](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroWissen/Fachregister.md) · [34 mathematische Teilgebiete](https://github.com/dcgrosi/GroTeckMathe/blob/main/Millennium/Fachgebiete-34.md). Beide Ebenen sind getrennt; Suchbeziehungen sind keine Fachbeweise. [GroTube84](https://www.youtube.com/@grotube84).
