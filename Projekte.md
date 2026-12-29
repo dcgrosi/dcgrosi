@@ -62,3 +62,8 @@ Die Medienwege verbinden Erklärungen mit den veröffentlichten Unterlagen; Vide
 ## Rätsel in einer gemeinsamen Grundsprache
 
 [Grundsprache und Lösungswege](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/Grundsprache-und-Loesungswege.md) · [351 Fachpaarfragen](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroWissen/Raetsel-Grundsprache.csv). Gesucht, gegeben, Bezug, Prüfung, Ergebnis und Rückweg. 19 vorhandene Arbeitskennungen und acht weitere Prüfdokumente übersetzt. Begrenzte Antworten und geprüfte Sätze sind mit ihren Originalen verknüpft; offene Fragen bleiben offen. Keine vollständige Einzelinventur der historischen Kataloge und kein neuer Millennium-Beweis.
+
+
+## Bücher: persönliche Herkunft und betrieblicher Vertriebsweg
+
+Die Bücher und Forschungsimpulse stammen von Dennis Christian Großer ([ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505)); KI-gestützte Bearbeitung, weitere Beiträge und Fremdquellen werden je Werk ausgewiesen. [GroTeck Hausmeisterservice](https://groteck.de/) ist der vorgesehene betriebliche Veröffentlichungs- und Vertriebsweg; KiBi Spezial unterstützt die technische Aufbereitung. Das ist keine Übertragung persönlicher Urheberschaft und keine Freigabe sämtlicher Buchentwürfe. Der [veröffentlichte Forschungsbericht](https://doi.org/10.5281/zenodo.25754389) ist bereits öffentlich zugänglich. Weitere Werke, Verkauf, Preise und Rechte je Ausgabe gesondert prüfen.
