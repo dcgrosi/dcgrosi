@@ -57,3 +57,8 @@ Die Medienwege verbinden Erklärungen mit den veröffentlichten Unterlagen; Vide
 ## Wissenschaften und Mathematik
 
 [Wissenschaftsregister: alle 27 historischen Fachkennungen und 351 Paarbezüge](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroWissen/Fachregister.md) · [34 mathematische Teilgebiete](https://github.com/dcgrosi/GroTeckMathe/blob/main/Millennium/Fachgebiete-34.md). Beide Ebenen sind getrennt; Suchbeziehungen sind keine Fachbeweise. [GroTube84](https://www.youtube.com/@grotube84).
+
+
+## Rätsel in einer gemeinsamen Grundsprache
+
+[Grundsprache und Lösungswege](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroTeckRaetsel/Grundsprache-und-Loesungswege.md) · [351 Fachpaarfragen](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroWissen/Raetsel-Grundsprache.csv). Gesucht, gegeben, Bezug, Prüfung, Ergebnis und Rückweg. 19 vorhandene Arbeitskennungen und acht weitere Prüfdokumente übersetzt. Begrenzte Antworten und geprüfte Sätze sind mit ihren Originalen verknüpft; offene Fragen bleiben offen. Keine vollständige Einzelinventur der historischen Kataloge und kein neuer Millennium-Beweis.
