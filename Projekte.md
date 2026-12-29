@@ -28,3 +28,14 @@ Das Grundsystem Gro ordnet die Module und ihre Übergaben. Die Betriebsablage, K
 [Zurück zum Profil](https://github.com/dcgrosi) · [ORCID](https://orcid.org/0009-0001-0727-9505)
 
 Projektübersicht · 29.12.2026 · GroTeck Hausservice
+
+
+## Veröffentlichter Forschungsbericht: GroUniversalformel
+
+29.12.2026	GroUniversalformel – veröffentlichter Forschungsbericht	Navi	GroTeck	Publikationsverweis
+
+Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · GroTeck Hausmeisterservice / KiBi Spezial.
+
+[GroUniversalformel – Ein modularer Arbeitsrahmen für zulässige Berechnungen, Erhaltung und endliche Minimierung](https://doi.org/10.5281/zenodo.25754389) · Zenodo-Bericht, 29.12.2026, CC BY 4.0. [Mathematische Quellen und Geltungsgrenzen](https://github.com/dcgrosi/GroTeckMathe/blob/main/Millennium/Universalformel.md). Forschungsbericht, nicht begutachteter Beweis einer universellen Lösungsmethode oder eines Millenniumsproblems.
+
+29.12.2026	GroUniversalformel – veröffentlichter Forschungsbericht	Navi	GroTeck	Publikationsverweis
