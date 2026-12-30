@@ -53,8 +53,11 @@ Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0
 - [GroUniversalformel – Ein modularer Arbeitsrahmen für zulässige Berechnungen, Erhaltung und endliche Minimierung](https://doi.org/10.5281/zenodo.25754389) · DOI 10.5281/zenodo.25754389.
 - [GroUniversalformel – Zwei Millennium-Prüfrunden und mathematische Modellbeweise](https://doi.org/10.5281/zenodo.25772695) · DOI 10.5281/zenodo.25772695.
 - [Wie weit komme ich mit Reden? – GroUniversalformel im fachübergreifenden Praxistest](https://doi.org/10.5281/zenodo.25793452) · DOI 10.5281/zenodo.25793452 · CC BY 4.0, explorative Fallstudie mit sechs Anwendungsfällen.
+- [GroUniversalformel – M02: Auswahl und Mengenerhaltung (Modellprüfung zur Riemannschen Vermutung)](https://doi.org/10.5281/zenodo.25808890) · [GitHub-Original GT-M02-LEAN-3012](https://github.com/dcgrosi/GroTeckMathe/blob/76f7461b9d89579ec9e30f24fce774f7e2bd6362/Forschungsverbund/Teilloesungen/GT-M02-LEAN-3012.md) · Zenodo, 30.12.2026, CC BY 4.0.
+- [GroUniversalformel – Modellprüfungen zu P versus NP, Hodge und Yang–Mills](https://doi.org/10.5281/zenodo.25808968) · [GitHub-Original GT-MILL-DREI-3012](https://github.com/dcgrosi/GroTeckMathe/blob/bfeefba438d445a4a30cd1b6d4c248f57560fb0c/Forschungsverbund/Teilloesungen/GT-MILL-DREI-3012.md) · Zenodo, 30.12.2026, CC BY 4.0.
+- [GroUniversalformel – Sieben Millennium-Fragen: Ergänzende Modellprüfungen und Beweisgrenzen](https://doi.org/10.5281/zenodo.25810526) · [GitHub-Original GT-MILL-VIER-3012](https://github.com/dcgrosi/GroTeckMathe/blob/26386541632e7693c8f90162dc6e4c3bdc30af1e/Forschungsverbund/Teilloesungen/GT-MILL-VIER-3012.md) · Zenodo, 30.12.2026, CC BY 4.0.
 
-Die DataCite-Metadaten beider Berichte führen Dennis Christian Großer als Autor mit seiner persönlichen ORCID. Dokumentierte mathematische Teilresultate und Modellprüfungen, keine behauptete allgemeine Lösung der Millennium-Probleme und kein Nachweis unabhängiger Begutachtung. [Öffentlicher Prüfsatzverbund](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Millennium-Pruefsatzverbund.md).
+Die sechs öffentlichen Zenodo-Berichte führen Dennis Christian Großer als Autor mit seiner persönlichen ORCID. Dokumentierte mathematische Teilresultate und Modellprüfungen, keine behauptete allgemeine Lösung der Millennium-Probleme und kein Nachweis unabhängiger Begutachtung. [Öffentlicher Prüfsatzverbund](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Millennium-Pruefsatzverbund.md).
 
 
 ## Offener Forschungsauftrag GT-UF-SELBSTPRAXIS-3012 · 30.12.2026
