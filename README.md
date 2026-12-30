@@ -55,3 +55,9 @@ Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0
 - [Wie weit komme ich mit Reden? – GroUniversalformel im fachübergreifenden Praxistest](https://doi.org/10.5281/zenodo.25793452) · DOI 10.5281/zenodo.25793452 · CC BY 4.0, explorative Fallstudie mit sechs Anwendungsfällen.
 
 Die DataCite-Metadaten beider Berichte führen Dennis Christian Großer als Autor mit seiner persönlichen ORCID. Dokumentierte mathematische Teilresultate und Modellprüfungen, keine behauptete allgemeine Lösung der Millennium-Probleme und kein Nachweis unabhängiger Begutachtung. [Öffentlicher Prüfsatzverbund](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Millennium-Pruefsatzverbund.md).
+
+
+## Offener Forschungsauftrag GT-UF-SELBSTPRAXIS-3012 · 30.12.2026
+Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · GroTeck Hausmeisterservice / KiBi Spezial · Oberforschung „Wie weit komme ich mit Reden?“
+[Universalformel im eigenen Werdegang: neun konkrete Fallbeispiele, Quellcode, Gegenproben und Einladung zur unabhängigen Prüfung](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Universalformel-Praxisauftrag.md). Neue isolierte JavaScript-Modellprobe: 10.884/10.884 Assertions erfolgreich; positive und negative Fälle. Externe Projektbeiträge und vorhandene Lean-Nachweise separat ausgewiesen. Ziel: selbstbestimmter Handlungsspielraum; universelle Gültigkeit, allgemeine Millennium-Lösung und unabhängige Replikation ausdrücklich offen. Bezugsbericht [Zenodo 10.5281/zenodo.25793452](https://doi.org/10.5281/zenodo.25793452). Keine neue DOI.
+30.12.2026 · GT-UF-SELBSTPRAXIS-3012 · Navi, im Auftrag Dennis Christian Großer · öffentliche Modellprobe und Forschungsauftrag
