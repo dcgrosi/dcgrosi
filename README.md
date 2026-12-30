@@ -44,3 +44,13 @@ Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0
 ## Bücher: persönliche Herkunft und betrieblicher Vertriebsweg
 
 Die Bücher und Forschungsimpulse stammen von Dennis Christian Großer ([ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505)); KI-gestützte Bearbeitung, weitere Beiträge und Fremdquellen werden je Werk ausgewiesen. [GroTeck Hausmeisterservice](https://groteck.de/) ist der vorgesehene betriebliche Veröffentlichungs- und Vertriebsweg; KiBi Spezial unterstützt die technische Aufbereitung. Das ist keine Übertragung persönlicher Urheberschaft und keine Freigabe sämtlicher Buchentwürfe. Der [veröffentlichte Forschungsbericht](https://doi.org/10.5281/zenodo.25754389) ist bereits öffentlich zugänglich. Weitere Werke, Verkauf, Preise und Rechte je Ausgabe gesondert prüfen.
+
+
+## Öffentliche Forschungsarbeiten · zitierbare Originale
+
+Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505)
+
+- [GroUniversalformel – Ein modularer Arbeitsrahmen für zulässige Berechnungen, Erhaltung und endliche Minimierung](https://doi.org/10.5281/zenodo.25754389) · DOI 10.5281/zenodo.25754389.
+- [GroUniversalformel – Zwei Millennium-Prüfrunden und mathematische Modellbeweise](https://doi.org/10.5281/zenodo.25772695) · DOI 10.5281/zenodo.25772695.
+
+Die DataCite-Metadaten beider Berichte führen Dennis Christian Großer als Autor mit seiner persönlichen ORCID. Dokumentierte mathematische Teilresultate und Modellprüfungen, keine behauptete allgemeine Lösung der Millennium-Probleme und kein Nachweis unabhängiger Begutachtung. [Öffentlicher Prüfsatzverbund](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Millennium-Pruefsatzverbund.md).
