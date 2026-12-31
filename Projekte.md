@@ -117,3 +117,8 @@ Fremde Originalprojekte und ihre Autorinnen/Autoren bleiben getrennt. Die verlin
 [GroTeck-Prüfstand](https://gitlab.com/dcgrosi/groteck-pruefstand) · versionierte technische Gegenprüfungen der freigegebenen Forschungssoftware und Lean-Dateien. [GroTeck-Selbstentwicklungsrad](https://gitlab.com/info5306/groteck-selbstentwicklungsrad) · veröffentlichtes Entwicklungsarchiv, keine produktiv gekoppelte Software. Beide Projekte sind öffentlich erreichbar; die getrennte Firmenwerkstatt bleibt privat. [Hausservice](https://groteck.de/) · [KiBi Spezial und öffentliche Module](https://github.com/dcgrosi/GroTest/tree/main/Module) · [Forschungs-ID](https://orcid.org/0009-0001-0727-9505). Öffentliche Einsicht ist keine pauschale Lizenz oder Produktivfreigabe; Lizenz und Prüfgrenze je Quelle beachten.
 
 31.12.2026 · [Propario #279 zugewiesen](https://github.com/schlatter/propario/issues/279#issuecomment-8254326113); mobile Prüfung in beiden Sprachen noch offen, keine Einreichung behauptet.
+
+
+## Selbst nachbauen und mitwirken
+
+[Handbuch – eigener Knoten, Konten, Anbieter und Projektverbindungen](https://github.com/dcgrosi/GroTeck-Die-Deutsche-KI/blob/main/Handbuch/Austausch-Nachbauen.md) · [Optionale Austausch-Zettel](https://github.com/dcgrosi/GroTeck-Die-Deutsche-KI/blob/main/Handbuch/Austausch-Zettel.json). Freiwillige, selbstbestimmte Teilnahme via passende öffentliche Issues und eigene lizenzkonforme Forks; keine automatische Kopplung. Der lokale Testknoten ist kein produktiver Messenger. 
