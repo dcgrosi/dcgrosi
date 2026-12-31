@@ -14,7 +14,7 @@ Ein Schlüssel fehlt. Welche Leistungen sind betroffen? Die [Leistungspakete](ht
 | Was ändert sich, wenn nur ein Arbeitsweg betroffen ist? | [Fehlerumfang](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroWissen/Fehlerumfang.md) | 16 Varianten mit vorgegebener Reichweite |
 | Wie erkennt man vertauschte Fragen? | [Selbstprüfung](https://github.com/dcgrosi/GroTeckMathe/blob/main/GroWissen/Selbstpruefung.md) | Registerprüfung für 351 Fachpaare |
 | Welche Mathematik lässt sich nachprüfen? | [Forschungsregister](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsregister.md) und [Prüfanleitung](https://github.com/dcgrosi/GroTeckMathe/blob/main/Nachpruefen.md) | Aussagen gelten im jeweiligen Modell. |
-| Wo gibt es Versuche mit GroCode? | [GroTest](https://github.com/dcgrosi/GroTest) | Experimentelle Prüfstände |
+| Wo gibt es Versuche mit GroCode? | [GroTest](https://github.com/dcgrosi/GroTest) · [Öffentlicher Modulbaukasten](https://github.com/dcgrosi/GroTest/tree/main/Module) | Experimentelle Funktionsmodule mit lokalem Selbstprüfer, keine produktive Freigabe |
 | Wie weit ist die lokale KI? | [Denki für Windows](https://github.com/dcgrosi/Denki-App) | Sicherheitsprüfung offen. Vorerst nicht ausführen. |
 | Was lässt sich auf andere Betriebe übertragen? | [GroTeck für jeden](https://github.com/dcgrosi/GroTeckFuerJeden) | Mikro-Franchise in Entwicklung |
 | Wie dokumentiert GroTeck das Netzwerk eines Standorts? | [Wifi](https://github.com/dcgrosi/Wifi) | Übersicht zu WLAN, Router und Netzwerkplan |
