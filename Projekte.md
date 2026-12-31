@@ -110,3 +110,10 @@ Die drei Notebooks waren bei der Freigabeprüfung am 31.12.2026 als öffentlich 
 - **Weitere belegte fachliche Beteiligungen:** [Provenbugs #104](https://github.com/Reeju2019/provenbugs/issues/104), [gln #137](https://github.com/constantterm/gln/issues/137), [Repobrain #496](https://github.com/study8677/repobrain/issues/496), [two-answers #9](https://github.com/phanindrasai27/two-answers/issues/9), [Formal Conjectures #422](https://github.com/google-deepmind/formal-conjectures/issues/422). Rückmeldungen, Tests und Vorschläge sind keine pauschale Lösung oder Abnahme sämtlicher Projekte.
 
 Fremde Originalprojekte und ihre Autorinnen/Autoren bleiben getrennt. Die verlinkten eigenen Beiträge wurden unter dcgrosi mit KI-Unterstützung erarbeitet; die ORCID verbindet das persönliche Forschungsprofil, beansprucht nicht fremden Code. Keine Aussage über bezahlte Kundenaufträge, wissenschaftliche Begutachtung oder vollständige Integration offener Vorschläge. [Zurück zum Profil](https://github.com/dcgrosi).
+
+
+## Zweiter öffentlicher Prüf- und Entwicklungsweg (GitLab)
+
+[GroTeck-Prüfstand](https://gitlab.com/dcgrosi/groteck-pruefstand) · versionierte technische Gegenprüfungen der freigegebenen Forschungssoftware und Lean-Dateien. [GroTeck-Selbstentwicklungsrad](https://gitlab.com/info5306/groteck-selbstentwicklungsrad) · veröffentlichtes Entwicklungsarchiv, keine produktiv gekoppelte Software. Beide Projekte sind öffentlich erreichbar; die getrennte Firmenwerkstatt bleibt privat. [Hausservice](https://groteck.de/) · [KiBi Spezial und öffentliche Module](https://github.com/dcgrosi/GroTest/tree/main/Module) · [Forschungs-ID](https://orcid.org/0009-0001-0727-9505). Öffentliche Einsicht ist keine pauschale Lizenz oder Produktivfreigabe; Lizenz und Prüfgrenze je Quelle beachten.
+
+31.12.2026 · [Propario #279 zugewiesen](https://github.com/schlatter/propario/issues/279#issuecomment-8254326113); mobile Prüfung in beiden Sprachen noch offen, keine Einreichung behauptet.
