@@ -14,6 +14,8 @@ Von der Glühbirne bis zur KI-Architektur. Ein Mann für alles. Dennis Christian
 
 [Öffentliche Projektübersicht](Projekte.md) · [Hausservice](https://groteck.de/) · [GroTeckMathe](https://github.com/dcgrosi/GroTeckMathe) · [Forschungsregister](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsregister.md) · [Rätselecke](https://github.com/dcgrosi/GroR-tzel) · [GroTeck für jeden](https://github.com/dcgrosi/GroTeckFuerJeden) · [GroTube84](https://www.youtube.com/@GroTube84).
 
+**[Öffentliche Wissensbibliothek – Bücher, Wissen und Märchenwelt](Projekte.md#öffentliche-wissensbibliothek-auf-notebooklm)**
+
 **Veröffentlichte Arbeiten (Zenodo):** [Universalformel](https://doi.org/10.5281/zenodo.25754389) · [Zwei Prüfrunden](https://doi.org/10.5281/zenodo.25772695) · [Wie weit komme ich mit Reden?](https://doi.org/10.5281/zenodo.25793452) · [M02](https://doi.org/10.5281/zenodo.25808890) · [M01/M04/M06](https://doi.org/10.5281/zenodo.25808968) · [Sieben Millennium-Fragen](https://doi.org/10.5281/zenodo.25810526).
 
 
