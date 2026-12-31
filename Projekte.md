@@ -98,3 +98,14 @@ Dennis Christian Großer · GroTeck Hausmeisterservice / KiBi Spezial · 31.12.2
 Die drei Notebooks waren bei der Freigabeprüfung am 31.12.2026 als öffentlich per Link gekennzeichnet (14, 31 bzw. 26 Quellen). Google kann eine Anmeldung verlangen; ein anonymes Öffnen und der vollständige Quelleninhalt wurden nicht unabhängig abgenommen. Die Verweise ändern keine Freigaben und sind keine pauschale Lizenz für alle Quellen. Betriebliche Arbeitsnotebooks und persönliche Unterlagen sind nicht Teil dieses öffentlichen Einstiegs.
 
 [Zurück zum Profil](https://github.com/dcgrosi) · [GroTube84](https://www.youtube.com/@GroTube84) · [ORCID](https://orcid.org/0009-0001-0727-9505).
+
+## Externe Open-Source-Beiträge – geprüfte Nachweise
+
+31.12.2026 · Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · GroTeck Hausmeisterservice / KiBi Spezial · mit KI-Unterstützung.
+
+- **Zwei zugewiesene und abgeschlossene Aufgaben bei Propario:** [#214](https://github.com/schlatter/propario/issues/214) / [Änderung #272](https://github.com/schlatter/propario/pull/272), [#215](https://github.com/schlatter/propario/issues/215) / [Änderung #227](https://github.com/schlatter/propario/pull/227).
+- **Übernommene eigene Änderungen:** [CadSlate2D #723](https://github.com/cadslate2d/cadslate2d/pull/723), [simply-simplify-language #26](https://github.com/machinelearningZH/simply-simplify-language/pull/26). Noch offen: [CadSlate2D #722](https://github.com/cadslate2d/cadslate2d/pull/722).
+- **Übersetzungsvorschläge:** Escale [Deutsch](https://github.com/Skitourer/escale/issues/78), [Italienisch](https://github.com/Skitourer/escale/issues/80), [Polnisch](https://github.com/Skitourer/escale/issues/81), [Niederländisch](https://github.com/Skitourer/escale/issues/82), [Schwedisch](https://github.com/Skitourer/escale/issues/86); Betreiber-PR [#108](https://github.com/Skitourer/escale/pull/108) übernommen. Beiträge im fremden [Vatra-PR #9](https://github.com/RazvanR1/Vatra/pull/9), noch offen.
+- **Weitere belegte fachliche Beteiligungen:** [Provenbugs #104](https://github.com/Reeju2019/provenbugs/issues/104), [gln #137](https://github.com/constantterm/gln/issues/137), [Repobrain #496](https://github.com/study8677/repobrain/issues/496), [two-answers #9](https://github.com/phanindrasai27/two-answers/issues/9), [Formal Conjectures #422](https://github.com/google-deepmind/formal-conjectures/issues/422). Rückmeldungen, Tests und Vorschläge sind keine pauschale Lösung oder Abnahme sämtlicher Projekte.
+
+Fremde Originalprojekte und ihre Autorinnen/Autoren bleiben getrennt. Die verlinkten eigenen Beiträge wurden unter dcgrosi mit KI-Unterstützung erarbeitet; die ORCID verbindet das persönliche Forschungsprofil, beansprucht nicht fremden Code. Keine Aussage über bezahlte Kundenaufträge, wissenschaftliche Begutachtung oder vollständige Integration offener Vorschläge. [Zurück zum Profil](https://github.com/dcgrosi).
