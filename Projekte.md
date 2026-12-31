@@ -86,3 +86,15 @@ Kreativer Entwicklungszweig von Dennis Christian Großer (GroTeck Hausmeisterser
 
 
 **Öffentliche Rückwege:** [Dennis Christian Großer – Profil und Ausgangspunkt](https://github.com/dcgrosi/dcgrosi/blob/main/README.md) · [GroTeckMathe – Projektstartseite](https://github.com/dcgrosi/GroTeckMathe/blob/main/README.md). Bereits veröffentlichte Projektwege; keine Änderung privater Freigaben.
+
+## Öffentliche Wissensbibliothek auf NotebookLM
+
+Dennis Christian Großer · GroTeck Hausmeisterservice / KiBi Spezial · 31.12.2026
+
+- [Lernbibliothek & Wissen](https://notebook.google.com/notebook/99bc1dbb-06bc-4ed1-b441-edfa9e9fe704) – Wissenszugang.
+- [Ich erklär die Welt so wie sie mir gefällt](https://notebook.google.com/notebook/096e6368-492d-45e6-b2d0-86902cc4c014) – Buch- und Gedankenwelt.
+- [Märchenwelt V2](https://notebook.google.com/notebook/735051e9-58cd-401d-a9fb-6b4ffabdcd0c) – kreative Geschichten und Lernzugänge.
+
+Die drei Notebooks waren bei der Freigabeprüfung am 31.12.2026 als öffentlich per Link gekennzeichnet (14, 31 bzw. 26 Quellen). Google kann eine Anmeldung verlangen; ein anonymes Öffnen und der vollständige Quelleninhalt wurden nicht unabhängig abgenommen. Die Verweise ändern keine Freigaben und sind keine pauschale Lizenz für alle Quellen. Betriebliche Arbeitsnotebooks und persönliche Unterlagen sind nicht Teil dieses öffentlichen Einstiegs.
+
+[Zurück zum Profil](https://github.com/dcgrosi) · [GroTube84](https://www.youtube.com/@GroTube84) · [ORCID](https://orcid.org/0009-0001-0727-9505).
