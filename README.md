@@ -18,7 +18,7 @@ Von der Glühbirne bis zur KI-Architektur. Ein Mann für alles. Dennis Christian
 
 **[Öffentliche Wissensbibliothek – Bücher, Wissen und Märchenwelt](Projekte.md#öffentliche-wissensbibliothek-auf-notebooklm)**
 
-**Veröffentlichte Arbeiten (Zenodo):** [Universalformel](https://doi.org/10.5281/zenodo.25754389) · [Zwei Prüfrunden](https://doi.org/10.5281/zenodo.25772695) · [Wie weit komme ich mit Reden?](https://doi.org/10.5281/zenodo.25793452) · [M02](https://doi.org/10.5281/zenodo.25808890) · [M01/M04/M06](https://doi.org/10.5281/zenodo.25808968) · [Sieben Millennium-Fragen](https://doi.org/10.5281/zenodo.25810526).
+**Veröffentlichte Arbeiten (Zenodo):** [Universalformel](https://doi.org/10.5281/zenodo.25754389) · [Zwei Prüfrunden](https://doi.org/10.5281/zenodo.25772695) · [Wie weit komme ich mit Reden?](https://doi.org/10.5281/zenodo.25793452) · [M02](https://doi.org/10.5281/zenodo.25808890) · [M01/M04/M06](https://doi.org/10.5281/zenodo.25808968) · [Sieben Millennium-Fragen](https://doi.org/10.5281/zenodo.25810526) · [Öffentliches GitHub-Forschungsarchiv, neun Quellstände](https://doi.org/10.5281/zenodo.25823871).
 
 
 **Rückweg:** [Projektübersicht](https://github.com/dcgrosi/dcgrosi/blob/main/Projekte.md) · [README-Mustervorlage](https://github.com/dcgrosi/GroTeckMathe/blob/main/Projekte/README-Vorlage.md) · [Originalfassung vor Kürzung](https://github.com/dcgrosi/dcgrosi/blob/c44744b7f4a4cec37b7efb54e0b1424f17744b07/README.md).
