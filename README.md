@@ -2,6 +2,12 @@
 
 # GroTeck Hausservice
 
+## Forschung / Research · 01.01.2027
+**883 inventarisierte Lean-Satzdeklarationen vor der neuen Runde; 15 weitere formal geprüfte Aussagen.** In derselben Zählbasis 898, davon 690 im öffentlichen GroTeckMathe-Hauptbestand. Keine Zahl unabhängiger Entdeckungen oder gelöster Weltprobleme. [Satzbestand, Prüfstatus und Originalbelege](https://github.com/dcgrosi/GroTeckMathe/blob/8d8e344e3ec6d16dc8e7c4e6f5e6d3dab5f98f18/Forschungsverbund/Veroeffentlichungen/Satzbestand-0101.md) · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505). Forschungsimpulse Dennis Christian Großer, Ausarbeitung mit KI-Unterstützung; Herkunft und Prüfgrenzen in den Originalen.
+
+**Research inventory:** 883 declarations before the new package, plus 15 mechanically checked Lean statements (898 on the same counting basis). This is not a count of independent discoveries. See the linked report for scope, sources and verification status.
+
+
 ## 🎉 Frohes neues Jahr 2027!
 
 Danke an alle, mit denen wir lernen, ausprobieren und einander helfen durften. Als kleines Neujahrsgeschenk gibt es unseren [Zettelkasten zum Nachbauen](https://github.com/dcgrosi/GroTeck-Die-Deutsche-KI/blob/main/Handbuch/Austausch-Nachbauen.md). Fragen kostet nichts. ✌️🌀⚡💫💥✌️
