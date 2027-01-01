@@ -8,7 +8,15 @@ Danke an alle, mit denen wir lernen, ausprobieren und einander helfen durften. A
 
 **Happy New Year 2027!** Thanks to everyone we've learned from and worked with. Our little New Year's gift is a [guide to building your own knowledge notebook](https://github.com/dcgrosi/GroTeck-Die-Deutsche-KI/blob/main/Handbuch/Austausch-Nachbauen.md). Asking questions costs nothing. ✌️
 
-Dennis / GroTeck · mit KI-Unterstützung von Navi / with AI assistance from Navi.
+> ✌️🌀⚡💫💥✌️
+>
+> **Nimm, was du brauchst. Bau selbst, was du möchtest.**  
+> Wenn du einen besseren Weg findest, zeig ihn uns. Wir lernen gerne von dir.
+>
+> **Euer Hausmeisterservice**  
+> Dennis Christian Großer · GroTeck ✌️
+
+Mit KI-Unterstützung von Navi / With AI assistance from Navi.
 
 <details>
 <summary>🌍 Neujahrsgrüße in 15 Sprachen / New Year greetings in 15 languages</summary>
