@@ -14,7 +14,7 @@ Danke an alle, mit denen wir lernen, ausprobieren und einander helfen durften. A
 > Wenn du einen besseren Weg findest, zeig ihn uns. Wir lernen gerne von dir.
 >
 > **Euer Hausmeisterservice**  
-> Dennis Christian Großer · GroTeck ✌️
+> Kiwi Spezial, Dennis C. Großer ✌️
 
 Mit KI-Unterstützung von Navi / With AI assistance from Navi.
 
