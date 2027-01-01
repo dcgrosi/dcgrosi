@@ -131,3 +131,56 @@ Fremde Originalprojekte und ihre Autorinnen/Autoren bleiben getrennt. Die verlin
 ## Selbst nachbauen und mitwirken
 
 [Öffentlicher Mitmach- und Übergabepunkt](https://github.com/dcgrosi/GroTeck-Die-Deutsche-KI/issues/1) – freiwillig ausprobieren und selbst prüfen. [Handbuch – eigener Knoten, Konten, Anbieter und Projektverbindungen](https://github.com/dcgrosi/GroTeck-Die-Deutsche-KI/blob/main/Handbuch/Austausch-Nachbauen.md) · [Optionale Austausch-Zettel](https://github.com/dcgrosi/GroTeck-Die-Deutsche-KI/blob/main/Handbuch/Austausch-Zettel.json). Freiwillige, selbstbestimmte Teilnahme via passende öffentliche Issues und eigene lizenzkonforme Forks; keine automatische Kopplung. Der lokale Testknoten ist kein produktiver Messenger. 
+
+
+## Herkunftsverzeichnis der Forks – 01.01.2027
+
+Dennis Christian Großer · [ORCID](https://orcid.org/0009-0001-0727-9505) · GroTeck Hausmeisterservice / KiBi Spezial · dokumentarische Gegenprüfung mit KI-Unterstützung.
+
+Die folgenden 32 öffentlichen Forks sind eigene Arbeitskopien. Das Originalprojekt und dessen Urheberrechte bleiben dem jeweiligen Projekt zugeordnet; der Repository-Name allein ist keine Aussage über persönliche Autorenschaft. Die Hauptzweige wurden am 01.01.2027 direkt mit dem jeweiligen Originalhauptzweig verglichen. +/− bezeichnet zusätzliche bzw. fehlende Commits im Vergleich zum Original, nicht die Anzahl eigener Entwicklungen; separate Prüfzweige und fremde Pull Requests zählen nicht in diesen Hauptzweigwert. Lizenzmetadaten sind Hinweise, keine Freigabe sämtlicher Dateien oder Assets.
+
+| Eigener Fork | Originalprojekt | Lizenzhinweis im geprüften Bestand | Hauptzweig (+/−) |
+|---|---|---|---|
+| [Lean](https://github.com/dcgrosi/Lean) | [QuantConnect/Lean](https://github.com/QuantConnect/Lean) | Apache-2.0 | +3/−2 |
+| [blitzbild-app](https://github.com/dcgrosi/blitzbild-app) | [cmagnussen/blitzbild-app](https://github.com/cmagnussen/blitzbild-app) | MIT | +1/−0 |
+| [deutschlandGeoJSON](https://github.com/dcgrosi/deutschlandGeoJSON) | [isellsoap/deutschlandGeoJSON](https://github.com/isellsoap/deutschlandGeoJSON) | Unlicense | +1/−0 |
+| [claude-fuer-deutsches-recht](https://github.com/dcgrosi/claude-fuer-deutsches-recht) | [Klotzkette/claude-fuer-deutsches-recht](https://github.com/Klotzkette/claude-fuer-deutsches-recht) | Apache-2.0 | +1/−8 |
+| [simply-simplify-language](https://github.com/dcgrosi/simply-simplify-language) | [machinelearningZH/simply-simplify-language](https://github.com/machinelearningZH/simply-simplify-language) | MIT | +0/−5 |
+| [propario](https://github.com/dcgrosi/propario) | [schlatter/propario](https://github.com/schlatter/propario) | AGPL-3.0 | +0/−52 |
+| [codefor.de](https://github.com/dcgrosi/codefor.de) | [okfde/codefor.de](https://github.com/okfde/codefor.de) | MIT | +0/−0 |
+| [datacenters-map](https://github.com/dcgrosi/datacenters-map) | [okfde/datacenters-map](https://github.com/okfde/datacenters-map) | Kein SPDX erkannt; Einzelprüfung | +0/−1 |
+| [deutschland](https://github.com/dcgrosi/deutschland) | [bundesAPI/deutschland](https://github.com/bundesAPI/deutschland) | Apache-2.0 | +0/−0 |
+| [pixel](https://github.com/dcgrosi/pixel) | [PlaceDE-Official/pixel](https://github.com/PlaceDE-Official/pixel) | Kein SPDX erkannt; Einzelprüfung | +0/−0 |
+| [mathesar](https://github.com/dcgrosi/mathesar) | [mathesar-foundation/mathesar](https://github.com/mathesar-foundation/mathesar) | GPL-3.0 | +0/−0 |
+| [nxnative](https://github.com/dcgrosi/nxnative) | [seedds/nxnative](https://github.com/seedds/nxnative) | MIT | +0/−160 |
+| [Book-Mathematical-Foundation-of-Reinforcement-Learning](https://github.com/dcgrosi/Book-Mathematical-Foundation-of-Reinforcement-Learning) | [MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning](https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning) | Kein SPDX erkannt; Einzelprüfung | +1/−0 |
+| [Mathematics-for-ML](https://github.com/dcgrosi/Mathematics-for-ML) | [dair-ai/Mathematics-for-ML](https://github.com/dair-ai/Mathematics-for-ML) | Kein SPDX erkannt; Einzelprüfung | +0/−0 |
+| [Book3_Elements-of-Mathematics](https://github.com/dcgrosi/Book3_Elements-of-Mathematics) | [Visualize-ML/Book3_Elements-of-Mathematics](https://github.com/Visualize-ML/Book3_Elements-of-Mathematics) | Kein SPDX erkannt; Einzelprüfung | +0/−0 |
+| [Marquee3000](https://github.com/dcgrosi/Marquee3000) | [ezekielaquino/Marquee3000](https://github.com/ezekielaquino/Marquee3000) | MIT | +0/−0 |
+| [node-millenium](https://github.com/dcgrosi/node-millenium) | [ashtuchkin/node-millenium](https://github.com/ashtuchkin/node-millenium) | Kein SPDX erkannt; Einzelprüfung; README: MIT | +12/−0 |
+| [starcitizen-deutsch-ini](https://github.com/dcgrosi/starcitizen-deutsch-ini) | [rjcncpt/starcitizen-deutsch-ini](https://github.com/rjcncpt/starcitizen-deutsch-ini) | NOASSERTION; README: CC BY-NC-SA 4.0 | +0/−0 |
+| [docs-de](https://github.com/dcgrosi/docs-de) | [MetaModels/docs-de](https://github.com/MetaModels/docs-de) | Kein SPDX erkannt; Einzelprüfung | +0/−0 |
+| [deutsche-gesetze-mcp](https://github.com/dcgrosi/deutsche-gesetze-mcp) | [floleuerer/deutsche-gesetze-mcp](https://github.com/floleuerer/deutsche-gesetze-mcp) | MIT | +0/−0 |
+| [Thorsten-Voice](https://github.com/dcgrosi/Thorsten-Voice) | [thorstenMueller/Thorsten-Voice](https://github.com/thorstenMueller/Thorsten-Voice) | CC0-1.0 | +0/−0 |
+| [avmtools](https://github.com/dcgrosi/avmtools) | [chikenborgir/avmtools](https://github.com/chikenborgir/avmtools) | MIT | +0/−0 |
+| [pingvin-share-x](https://github.com/dcgrosi/pingvin-share-x) | [smp46/pingvin-share-x](https://github.com/smp46/pingvin-share-x) | BSD-2-Clause | +0/−0 |
+| [tempfile-share](https://github.com/dcgrosi/tempfile-share) | [TheMille-Dev/tempfile-share](https://github.com/TheMille-Dev/tempfile-share) | MIT | +0/−0 |
+| [Filebrowser](https://github.com/dcgrosi/Filebrowser) | [OptoCloud/Filebrowser](https://github.com/OptoCloud/Filebrowser) | AGPL-3.0 | +0/−20 |
+| [cadslate2d](https://github.com/dcgrosi/cadslate2d) | [cadslate2d/cadslate2d](https://github.com/cadslate2d/cadslate2d) | AGPL-3.0 | +0/−118 |
+| [gln](https://github.com/dcgrosi/gln) | [constantterm/gln](https://github.com/constantterm/gln) | Apache-2.0 | +0/−0 |
+| [MillenniumAnkh](https://github.com/dcgrosi/MillenniumAnkh) | [umpolungfish/MillenniumAnkh](https://github.com/umpolungfish/MillenniumAnkh) | Kein SPDX erkannt; Einzelprüfung | +0/−0 |
+| [yuvomi](https://github.com/dcgrosi/yuvomi) | [ulsklyc/yuvomi](https://github.com/ulsklyc/yuvomi) | MIT | +0/−0 |
+| [provenbugs](https://github.com/dcgrosi/provenbugs) | [Reeju2019/provenbugs](https://github.com/Reeju2019/provenbugs) | MIT | +0/−0 |
+| [CLI-Anything](https://github.com/dcgrosi/CLI-Anything) | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Apache-2.0; cli-hub/setup.py: MIT – Abweichung | +0/−0 |
+| [colab-mcp](https://github.com/dcgrosi/colab-mcp) | [googlecolab/colab-mcp](https://github.com/googlecolab/colab-mcp) | Apache-2.0 | +0/−0 |
+
+**Eigene Beiträge getrennt:**
+
+- [node-millenium, Original ashtuchkin](https://github.com/ashtuchkin/node-millenium) · eigener [Knoten-Prüfbericht](https://github.com/dcgrosi/node-millenium/blob/master/GROTECK-PRUEFUNG.md) und [Handbuch](https://github.com/dcgrosi/node-millenium/blob/master/GROTECK-KNOTENHANDBUCH.md): begrenzter Worker-Rückweg im eigenen Fork korrigiert, Fremdcode und seine Herkunft bleiben getrennt.
+- [CLI-Anything, Original HKUDS](https://github.com/HKUDS/CLI-Anything) · [eigener Prüfzweig/Kleinknoten](https://github.com/dcgrosi/CLI-Anything/blob/14a4cf7b93eed33520c60408f9e5f2dba445fff0/GROTECK-KNOTENHANDBUCH.md): Cache-Rückweg korrigiert; ursprüngliche cli-hub-Suite 164/164, korrigiert 182/182. Nicht in Fremd- oder eigenen Hauptzweig übernommen; Paketlizenz-Abweichung vor einer eigenen Veröffentlichung klären.
+- [Colab MCP, Original googlecolab](https://github.com/googlecolab/colab-mcp) · [eigener Prüfzweig/Kleinknoten](https://github.com/dcgrosi/colab-mcp/blob/36fae9a94a38199cc208b7457a1759ad1354f44d/GROTECK-KNOTENHANDBUCH.md): Wiederholung nach Verbindungs-Timeout korrigiert; lokale Original-Suite 26/26, korrigiert 27/27. Kein echtes Colab/GPU-Laufen, kein fremder Hauptzweig geändert.
+- Weitere **tatsächlich belegte** [Beiträge und Prüfstatus](#externe-open-source-beiträge--geprüfte-nachweise) stehen im bestehenden Abschnitt; die Originalmeldungen dort wurden nicht überschrieben.
+
+Bei fehlender oder nicht eindeutiger Lizenz zunächst die einzelne Datei und ihre Originalquelle prüfen; keine pauschale Weitergabeberechtigung. CC BY-NC-SA bei starcitizen-deutsch-ini insbesondere nicht als kommerzielle Nutzungserlaubnis verstehen. Eigene Ergänzungen, Quellen, Lizenzbedingungen, KI-/menschliche Mitwirkung und Prüfbelege stets getrennt aufführen.
+
+01.01.2027 · GT-HERKUNFT-54-0101 · Dennis Christian Großer / Navi (KI-Unterstützung) · öffentlicher, datierter Herkunftsnachtrag

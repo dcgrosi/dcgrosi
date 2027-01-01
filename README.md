@@ -61,3 +61,12 @@ Von der Glühbirne bis zur KI-Architektur. Ein Mann für alles. Dennis Christian
 Die Originaldokumentation bleibt erreichbar. Dieser Zettel ist eine Navigationsansicht, keine neue Fachabnahme, Berechtigungsänderung oder Produktivfreigabe.
 
 31.12.2026	Modulare Navigation; Original erhalten	Navi (KI-Unterstützung)	GroTeck	dcgrosi
+
+
+## Herkunft und Beiträge – Nachtrag 01.01.2027
+
+- **Eigener Ursprung:** Dennis Christian Großer – Hausmeisterservice, Lern- und Forschungsprojekte; [historische Projektbeschreibung](https://github.com/dcgrosi/dcgrosi/blob/c44744b7f4a4cec37b7efb54e0b1424f17744b07/README.md) und [Projektübersicht](Projekte.md). Die KI-Unterstützung bei Bearbeitung und Gegenprüfung ist von persönlicher Urheberschaft und Beiträgen Dritter getrennt.
+- **Fremdbeispiel:** Die Auswahl der 15 Sprachen des Neujahrsgrußes folgt den [Escale-Sprachdateien von Skitourer und Mitwirkenden](https://github.com/Skitourer/escale/tree/main/locales); der Gruß und die KI-gestützten Zwillingsübersetzungen sind getrennte GroTeck-Beiträge. Kein Anspruch auf Escale selbst.
+- **[Herkunftsverzeichnis der eigenen Forks](Projekte.md#herkunftsverzeichnis-der-forks--01012027)**: Originalprojekt und eigener Arbeitszweig, keine Übernahme fremder Urheberschaft. Öffentliche Einzelbeiträge bleiben im [Beitragsregister](Projekte.md#externe-open-source-beiträge--geprüfte-nachweise) mit Quellen und Prüfstand dokumentiert.
+
+01.01.2027 · GT-HERKUNFT-54-0101 · Dennis Christian Großer · dokumentarischer Nachtrag mit KI-Unterstützung; vorherige Fassung unverändert erhalten.
