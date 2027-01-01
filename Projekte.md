@@ -21,7 +21,6 @@ Ein Schlüssel fehlt. Welche Leistungen sind betroffen? Die [Leistungspakete](ht
 | Wie lassen sich Rätsel aus verschiedenen Fachgebieten vergleichen? | [GroRätsel](https://github.com/dcgrosi/GroR-tzel) | Gemeinsame Grundsprache mit geprüften Teilantworten und offenen Fragen |
 | Wo ist das frühe Lern- und Leseprojekt? | [Buchstabenwelt](https://github.com/dcgrosi/Buchstabenwelt) | Historischer Originalquellstand Buchstabenwald, 26 Dateien; Logiktest bestanden, Browser- und Datenschutzprüfung offen. |
 | Welche endliche Fehlerkorrektur wurde untersucht? | [72er-Code – Linienanschluss und Fehlerkorrektur](https://github.com/dcgrosi/GroTeckMathe/blob/fc853921e9e05cf42691d69ef9c2d08dea22806d/GroTeckRaetsel/Alle-Faeden-Fehlerkorrektur.md) | Endlicher Modelltest, kein neuer Lean-Beweis oder allgemeiner Sicherheitsnachweis. |
-
 | Wie kann eine freiwillig vernetzte lokale KI aussehen? | [Die Deutsche KI](https://github.com/dcgrosi/GroTeck-Die-Deutsche-KI) | Öffentliche Forschungsvision, keine produktive Gesamtinfrastruktur. |
 
 ## Was intern bleibt
