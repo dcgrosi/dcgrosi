@@ -10,7 +10,7 @@ Danke an alle, mit denen wir lernen, ausprobieren und einander helfen durften. A
 
 > ✌️🌀⚡💫💥✌️
 >
-> **Nimm, was du brauchst. Bau selbst, was du möchtest.**  
+> **Bau selbst, was du möchtest.** Bei fertigen Bausteinen beachte bitte die jeweilige Lizenz.  
 > Wenn du einen besseren Weg findest, zeig ihn uns. Wir lernen gerne von dir.
 >
 > **Euer Hausmeisterservice**  
