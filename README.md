@@ -84,3 +84,11 @@ Die Originaldokumentation bleibt erreichbar. Dieser Zettel ist eine Navigationsa
 - **[Herkunftsverzeichnis der eigenen Forks](Projekte.md#herkunftsverzeichnis-der-forks--01012027)**: Originalprojekt und eigener Arbeitszweig, keine Übernahme fremder Urheberschaft. Öffentliche Einzelbeiträge bleiben im [Beitragsregister](Projekte.md#externe-open-source-beiträge--geprüfte-nachweise) mit Quellen und Prüfstand dokumentiert.
 
 01.01.2027 · GT-HERKUNFT-54-0101 · Dennis Christian Großer · dokumentarischer Nachtrag mit KI-Unterstützung; vorherige Fassung unverändert erhalten.
+
+
+## Sprache / Language · sinngemäße Zwillingsübersetzung
+Meine Originalsprache ist Deutsch. Eigene GitHub-Beiträge beginnen auf Deutsch; darunter folgt die sinngemäße Übersetzung in die tatsächliche Sprache des Gegenübers. Bedeutung, Quellen und technische Aussagen bleiben dabei erhalten. Wo eine Plattform individuelle Ansichten unterstützt, sieht jeder seine Sprache zuerst. Auf GitHub ist der Kommentar statisch, deshalb Deutsch zuerst. KI-Unterstützung wird kenntlich gemacht; die Beitragsregeln des Projekts werden respektiert.
+
+My original language is German. My GitHub contributions use German first, followed by a meaning-preserving translation into the recipient’s language. The meaning, sources and technical claims are preserved. AI assistance is disclosed and project contribution rules are respected.
+
+GroTeck Hausmeisterservice · KiBi Spezial · Dennis C. Großer · ✌️🌀⚡💫💥✌️
