@@ -10,6 +10,32 @@ Danke an alle, mit denen wir lernen, ausprobieren und einander helfen durften. A
 
 Dennis / GroTeck · mit KI-Unterstützung von Navi / with AI assistance from Navi.
 
+<details>
+<summary>🌍 Neujahrsgrüße in 15 Sprachen / New Year greetings in 15 languages</summary>
+
+Ein Beispiel für GroTecks Zwillingsübersetzung: sinngemäß, im Kontext, mit [deutschem Original](#-frohes-neues-jahr-2027). Die Sprachauswahl folgt den 15 [Escale-Sprachdateien](https://github.com/Skitourer/escale/tree/main/locales). KI-Übersetzungsentwürfe; muttersprachliche Korrekturen und weitere Sprachen sind willkommen.
+
+- **Deutsch (de) – Original:** Frohes neues Jahr 2027! Danke für die Zusammenarbeit. Wenn noch etwas offen ist, könnt ihr gerne fragen. Fragen kostet nichts.
+- **English (en):** Happy New Year 2027! Thank you for working with us. If you have any questions, feel free to ask. It costs nothing to ask.
+- **العربية (ar):** سنة جديدة سعيدة 2027! شكرًا على تعاونكم. إذا بقي لديكم أي سؤال، فلا تترددوا في طرحه. السؤال لا يكلف شيئًا.
+- **Čeština (cs):** Šťastný nový rok 2027! Děkujeme za spolupráci. Pokud máte ještě nějaké otázky, neváhejte se zeptat. Za zeptání nic nedáte.
+- **Ελληνικά (el):** Καλή χρονιά 2027! Ευχαριστούμε για τη συνεργασία. Αν έχετε απορίες, μη διστάσετε να ρωτήσετε. Μια ερώτηση δεν κοστίζει τίποτα.
+- **Español (es):** ¡Feliz año nuevo 2027! Gracias por la colaboración. Si queda alguna duda, no dudéis en preguntar. Preguntar no cuesta nada.
+- **Français (fr):** Bonne année 2027 ! Merci pour votre collaboration. S’il reste des questions, n’hésitez pas à les poser. Demander ne coûte rien.
+- **Italiano (it):** Buon anno 2027! Grazie per la collaborazione. Se avete ancora domande, non esitate a chiedere. Chiedere non costa nulla.
+- **Nederlands (nl):** Gelukkig nieuwjaar 2027! Bedankt voor de samenwerking. Als er nog vragen zijn, stel ze gerust. Vragen kost niets.
+- **Polski (pl):** Szczęśliwego Nowego Roku 2027! Dziękujemy za współpracę. Jeśli macie jeszcze jakieś pytania, śmiało pytajcie. Pytanie nic nie kosztuje.
+- **Português (pt):** Feliz Ano Novo de 2027! Obrigado pela colaboração. Se ainda tiverem dúvidas, podem perguntar à vontade. Perguntar não custa nada.
+- **Română (ro):** La mulți ani în 2027! Vă mulțumim pentru colaborare. Dacă mai aveți întrebări, nu ezitați să le puneți. Nu costă nimic să întrebați.
+- **Svenska (sv):** Gott nytt år 2027! Tack för samarbetet. Om ni har några frågor kvar är det bara att fråga. Det kostar inget att fråga.
+- **Українська (uk):** З Новим 2027 роком! Дякуємо за співпрацю. Якщо у вас залишилися запитання, сміливо запитуйте. Запитати нічого не коштує.
+- **中文 (zh):** 2027年新年快乐！感谢大家的合作。如果还有疑问，欢迎随时提问。提问不花钱。
+
+🎁 [Zettelkasten zum Nachbauen / Build your own knowledge notebook](https://github.com/dcgrosi/GroTeck-Die-Deutsche-KI/blob/main/Handbuch/Austausch-Nachbauen.md) · ✌️🌀⚡💫💥✌️
+
+</details>
+
+
 
 ![GroTeck – dcgrosi](GroTeck-Vorschau.png)
 
