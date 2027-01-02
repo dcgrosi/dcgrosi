@@ -16,6 +16,14 @@ Vom Hausmeisterservice zur eigenen Forschung und Entwicklung. Drei direkte Einst
 - **[Eigene KI ausprobieren](https://github.com/dcgrosi/GroTeck-Die-Deutsche-KI/blob/main/Lokal/README.md)** – den lokalen Wissens- und Zettelkasten-Testknoten nutzen; Entwicklungsstand und Grenzen beachten.
 - **[Anderen Projekten helfen](Projekte.md#externe-open-source-beiträge--geprüfte-nachweise)** – Beiträge, Zusammenarbeit und nachvollziehbare Verbesserungen an Open-Source-Projekten.
 
+### Goldener Blitz – Mathematik in Bewegung
+
+![Animierte diskrete Doppelstruktur des Goldenen Blitzes mit Zyklen 6, 8 und 14; gemeinsamer Rückkehrzeitpunkt 168.](Demos/Goldener-Blitz.gif)
+
+Mathematisches Modell: Drei Zyklen mit Längen 6, 8 und 14 treffen nach **kgV(6, 8, 14) = 168** Schritten wieder gemeinsam in ihrem Ausgangszustand ein. [Öffentlicher Beweis und Prüfgrenzen](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Teilloesungen/GT-BLITZ-ABSCHLUSS-0201-1307.md). Visualisierung eines diskreten Modells, keine produktive KI und kein physikalischer Nachweis.
+
+**In English:** An animated mathematical model with cycle lengths 6, 8 and 14; their least common multiple is 168, the shared return time. [Proof and scope](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Teilloesungen/GT-BLITZ-ABSCHLUSS-0201-1307.md). Not a production AI or a physical result.
+
 [Hausmeisterservice und Leistungen](https://groteck.de/) · [Alle Projekte](Projekte.md) · [Bücher, Wissen und Märchen](Projekte.md#öffentliche-wissensbibliothek-auf-notebooklm)
 
 **In English:** GroTeck Hausmeisterservice is the business origin; KiBi Spezial is its development area. [Verify the mathematics](https://github.com/dcgrosi/GroTeckMathe/blob/main/Nachpruefen.md), [try the local AI test node](https://github.com/dcgrosi/GroTeck-Die-Deutsche-KI/blob/main/Lokal/README.md), or [help other open-source projects](Projekte.md#externe-open-source-beiträge--geprüfte-nachweise). The test projects are not production-ready products unless expressly stated.
