@@ -215,3 +215,7 @@ Die Paketlizenz erfasst nicht automatisch Datensätze, API-Spezifikationen, Mark
 ## 02.01.2027 – Herkunftsnachtrag: Decepticon
 
 - [dcgrosi/Decepticon](https://github.com/dcgrosi/Decepticon) ist ein öffentlicher Fork des Originals [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon), nicht eigene Urheberschaft. Root-Lizenzdatei [Apache-2.0](https://github.com/BitterSecurity/Decepticon/blob/main/LICENSE) im Fork und Original mit gleicher Blob-ID direkt gelesen. Abfragefrage: Wie werden Fachaufgaben, Übergaben und Prüfzustände allgemein organisiert? Nur dokumentarischer Architekturvergleich; kein Betrieb, keine Codeübernahme, keine Sicherheitsprüfung, keine Mitautorenschaft oder Produktfreigabe. Damit 43 öffentliche Forks / 65 Repositories (22 eigene). Historischer 42er-Stand unverändert.
+
+## 02.01.2027 – Herkunftsnachtrag: obscura
+
+- [dcgrosi/obscura](https://github.com/dcgrosi/obscura) ist ein öffentlicher Fork von [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura). laut Projektmetadaten ein Browser ohne grafische Oberfläche für KI-Anwendungen. Die [Apache-2.0-Lizenzdatei](https://github.com/h4ckf0r0day/obscura/blob/main/LICENSE) wurde im Fork und Original mit gleicher Blob-ID gelesen. Quellenvermerk, keine eigene Urheberschaft, keine Funktionsprüfung oder Produktfreigabe. Neuer Bestand: 66 Repositories, 22 eigene und 44 Forks. Historische Zählungen bleiben erhalten.
