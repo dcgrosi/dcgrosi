@@ -248,3 +248,8 @@ Jede Abfragekarte trennt fremden Originalbeleg, beobachteten Bedarf, vorhandenen
 - [miniF2F #19](https://github.com/facebookresearch/miniF2F/issues/19): [Quellen- und Vollständigkeitsgegenprüfung](https://github.com/dcgrosi/miniF2F/blob/b510476d9d40a607aec5e85c6a3a846c65599c18/GROTECK-KLEINKNOTEN.json); 199 exakte Rechenproben, keine Benchmarkänderung.
 
 GroTeck KiBi Spezial · Dennis Christian Großer · KI-Unterstützung transparent · [ORCID](https://orcid.org/0009-0001-0727-9505) · keine externe Einreichung/Abnahme.
+
+
+### AlphaProof und DeepSeek – Gegenprüfung 02.01.2027
+- [AlphaProof #5 Provenienzregister](https://github.com/dcgrosi/alphaproof-nexus-results/blob/0a7fa181fe69adfbeede002aa1987fed2c06d2e8/GROTECK-PRUEFUNG/issue-5/README.md): 16 Deklarationen, 14 Zielkörper statisch sichtbar, kein neuer Lean-Lauf.
+- [DeepSeek #13/#11 Reproduzierbarkeitszettel](https://github.com/dcgrosi/DeepSeek-Prover-V2/blob/f4f1b8e11a931eee69d880b4391fc4f044071735/GROTECK-PRUEFUNG/issues-13-11/README.md): Originalquellen, bekannte Parameter und fehlende Benchmark-Pins; kein Modelllauf.
