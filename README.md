@@ -1,4 +1,4 @@
-31.12.2026	GroTeck Hausservice	Navi (KI-Unterstützung)	GroTeck	dcgrosi
+31.12.2026	GroTeck Hausservice	 (KI-Unterstützung)	GroTeck	dcgrosi
 
 # GroTeck Hausservice
 
