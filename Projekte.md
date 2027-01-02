@@ -240,3 +240,11 @@ Jede Abfragekarte trennt fremden Originalbeleg, beobachteten Bedarf, vorhandenen
 ## 02.01.2027 – unabhängige Gegenprüfung zu Anthropic formal-math #73
 
 [Vorhandener Korrekturvorschlag #74](https://github.com/anthropics/formal-math/pull/74) von enqiang; bestehender Fix bleibt dessen Beitrag. GroTecks eigener unabhängiger Prüfzweig [Bericht und 20 Regressionen](https://github.com/dcgrosi/formal-math/blob/5660752c0fd3c9737178b8b46ba97fcfabc22c8f/GROTECK-PRUEFUNG/issue-73/README.md): exakter Bash-Selector in synthetischen Git-Fixtures, Original 16/20, PR #74 20/20, 8→4 Jobs bei doppelter Split-Projektwahl; keine volle Lean-/CI-Ausführung und keine Upstream-Einreichung. [Aktualisierte Knotenkarte](https://github.com/dcgrosi/formal-math/blob/d34af6d35c03e87f4d5ab5e4c4b923107477c61f/GROTECK-KLEINKNOTEN.json). Dennis Christian Großer / Navi (KI-Unterstützung); keine Mitautorenschaft am bestehenden Fix beansprucht.
+
+
+### Gegenprüfung Google DeepMind und Meta – 02.01.2027
+
+- [Formal Papers #352](https://github.com/google-deepmind/formal-papers/issues/352): [isolierter Prüfbericht](https://github.com/dcgrosi/formal-papers/blob/87749fce6674269347bd636dc0b7b85e8b7db931/GROTECK-PRUEFUNG/issue-352/README.md), 8/15 → 15/15 Scannerfälle; Ursprung anirudhjanjirala, keine vollständige CI oder Annahme.
+- [miniF2F #19](https://github.com/facebookresearch/miniF2F/issues/19): [Quellen- und Vollständigkeitsgegenprüfung](https://github.com/dcgrosi/miniF2F/blob/b510476d9d40a607aec5e85c6a3a846c65599c18/GROTECK-KLEINKNOTEN.json); 199 exakte Rechenproben, keine Benchmarkänderung.
+
+GroTeck KiBi Spezial · Dennis Christian Großer · KI-Unterstützung transparent · [ORCID](https://orcid.org/0009-0001-0727-9505) · keine externe Einreichung/Abnahme.
