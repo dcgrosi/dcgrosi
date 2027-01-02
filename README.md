@@ -4,7 +4,7 @@
 
 ## Forschung / Research · aktueller Stand 02.01.2027
 
-**894 öffentliche Lean-Deklarationen** (774 im GroTeckMathe-Hauptbestand + 120 weitere geprüfte Quellen). Die 898 bleiben die bisherige Bestandszählbasis; Korrekturfassungen sind keine unabhängigen neuen Entdeckungen.
+**949 öffentlich einsehbare Lean-Satzdeklarationen** (829 aktive Deklarationen in 71 Lean-Dateien + 120 archivierte Quell-Deklarationen; archiviert ist nicht gleich neu abgenommen). Historische Zählstände 894 (774+120) und 898 bleiben dokumentiert. Korrekturfassungen sind keine unabhängigen neuen Entdeckungen. [Stand nach PR #100](https://github.com/dcgrosi/GroTeckMathe/commit/083e10b1a571d07789a46fb24f0a633abbf6183f).
 
 ### [Alle 120 weiteren geprüften Sätze direkt auf GitHub ansehen](https://github.com/dcgrosi/GroTeckMathe/blob/14826da94fe9ac98e3d1751cc0712cec0d8ae23a/Forschungsverbund/Veroeffentlichungen/Referenzquellen-0201/README.md)
 
@@ -12,7 +12,7 @@
 
 Forschungsimpulse Dennis Christian Großer; Formalisierung und Dokumentation mit KI-Unterstützung. Unabhängige menschliche Begutachtung und Neuheitsprüfung bleiben offen.
 
-**Research:** 894 visible Lean declarations, including corrected variants; [120 additional previously public declarations in a single GitHub index](https://github.com/dcgrosi/GroTeckMathe/blob/14826da94fe9ac98e3d1751cc0712cec0d8ae23a/Forschungsverbund/Veroeffentlichungen/Referenzquellen-0201/README.md). This is not a count of independent discoveries. Source provenance and existing checks included.
+**Research:** 949 publicly visible Lean source declarations (829 active in 71 files + 120 archived; archival status does not imply a new verification); historical 894 and 898 retained; corrected variants included; [120 additional previously public declarations in a single GitHub index](https://github.com/dcgrosi/GroTeckMathe/blob/14826da94fe9ac98e3d1751cc0712cec0d8ae23a/Forschungsverbund/Veroeffentlichungen/Referenzquellen-0201/README.md). This is not a count of independent discoveries. Source provenance and existing checks included.
 
 ## Historischer Forschungsstand / Historical inventory · 01.01.2027
 **883 inventarisierte Lean-Satzdeklarationen vor der neuen Runde; 15 weitere formal geprüfte Aussagen.** In derselben Zählbasis 898, davon 690 im öffentlichen GroTeckMathe-Hauptbestand und 118 weitere eigene GroTeck-Prüfdeklarationen (mit KI-Unterstützung) in eigenen öffentlich verlinkten Prüfständen/Projekten. 90 bleiben privat. Keine Zahl unabhängiger Entdeckungen oder gelöster Weltprobleme. [Satzbestand, Prüfstatus und Originalbelege](https://github.com/dcgrosi/GroTeckMathe/blob/2d8c3f43cefe2f3dfb2d011ff3aa60655aca138c/Forschungsverbund/Veroeffentlichungen/Satzbestand-0101.md) · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505). Forschungsimpulse Dennis Christian Großer, Ausarbeitung mit KI-Unterstützung; Herkunft und Prüfgrenzen in den Originalen.
