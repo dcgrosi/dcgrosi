@@ -219,3 +219,19 @@ Die Paketlizenz erfasst nicht automatisch Datensätze, API-Spezifikationen, Mark
 ## 02.01.2027 – Herkunftsnachtrag: obscura
 
 - [dcgrosi/obscura](https://github.com/dcgrosi/obscura) ist ein öffentlicher Fork von [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura). laut Projektmetadaten ein Browser ohne grafische Oberfläche für KI-Anwendungen. Die [Apache-2.0-Lizenzdatei](https://github.com/h4ckf0r0day/obscura/blob/main/LICENSE) wurde im Fork und Original mit gleicher Blob-ID gelesen. Quellenvermerk, keine eigene Urheberschaft, keine Funktionsprüfung oder Produktfreigabe. Neuer Bestand: 66 Repositories, 22 eigene und 44 Forks. Historische Zählungen bleiben erhalten.
+
+
+## 02.01.2027 – sechs mathematische Vergleichsknoten / Six mathematical reference nodes
+
+72 Repositories (22 eigene und 50 übernommene Vergleichsprojekte gegenüber vorherigem 66er-Stand; die sechs neuen Quellen sind Fremdprojekte). Separate, dokumentarische Prüfzweige auf Dennis' eigenen Forks; die Hauptzweige und fremden Originale bleiben unverändert. Keine automatische Kopplung, keine Behauptung neuer Entdeckungen oder zugewiesener Fremdaufträge.
+
+| Original / Original | GroTeck-Abfragekarte / Query card | Anschlussfrage / Candidate focus |
+|---|---|---|
+| [math](https://github.com/openai/math) | [Knoten](https://github.com/dcgrosi/math/blob/3e630a008f1086f3ca717ab4549e6c3071f81c3d/GROTECK-KLEINKNOTEN.json) | Comparator-Reproduzierbarkeit |
+| [formal-math](https://github.com/anthropics/formal-math) | [Knoten](https://github.com/dcgrosi/formal-math/blob/e62b30e402e5d8a68c10dd9fbcda0b26796b054e/GROTECK-KLEINKNOTEN.json) | Doppelte Projektwahl |
+| [formal-papers](https://github.com/google-deepmind/formal-papers) | [Knoten](https://github.com/dcgrosi/formal-papers/blob/440f34c742f8b3c32140f10d2732d6e5c2da0596/GROTECK-KLEINKNOTEN.json) | BibTeX-Feldgrenzen |
+| [alphaproof-nexus-results](https://github.com/google-deepmind/alphaproof-nexus-results) | [Knoten](https://github.com/dcgrosi/alphaproof-nexus-results/blob/5208a540ba41438aa9c0209f2aa80755d4859b97/GROTECK-KLEINKNOTEN.json) | Prüfstatus und Belegzuordnung |
+| [DeepSeek-Prover-V2](https://github.com/deepseek-ai/DeepSeek-Prover-V2) | [Knoten](https://github.com/dcgrosi/DeepSeek-Prover-V2/blob/7a5db8846c197f9dbddc1e8736815665c5e811bf/GROTECK-KLEINKNOTEN.json) | Benchmark-Konfiguration |
+| [miniF2F](https://github.com/facebookresearch/miniF2F) | [Knoten](https://github.com/dcgrosi/miniF2F/blob/2153810dd8429e30f9f44c185f732a374f82e513/GROTECK-KLEINKNOTEN.json) | Aufgaben-Vollständigkeit |
+
+Jede Abfragekarte trennt fremden Originalbeleg, beobachteten Bedarf, vorhandenen eigenen Baustein und Prüfgrenze. Hinweise auf offene Issues stammen aus deren öffentlichen Originalen; keine Einreichung oder Zustimmung der Betreiber wird behauptet. Lizenz und Beitragsvereinbarung sind vor einer tatsächlichen Einreichung separat zu beachten. Dennis Christian Großer · [ORCID](https://orcid.org/0009-0001-0727-9505) · GroTeck Hausmeisterservice / KiBi Spezial · KI-Unterstützung durch Navi.
