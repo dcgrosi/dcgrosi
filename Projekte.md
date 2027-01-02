@@ -235,3 +235,8 @@ Die Paketlizenz erfasst nicht automatisch Datensätze, API-Spezifikationen, Mark
 | [miniF2F](https://github.com/facebookresearch/miniF2F) | [Knoten](https://github.com/dcgrosi/miniF2F/blob/2153810dd8429e30f9f44c185f732a374f82e513/GROTECK-KLEINKNOTEN.json) | Aufgaben-Vollständigkeit |
 
 Jede Abfragekarte trennt fremden Originalbeleg, beobachteten Bedarf, vorhandenen eigenen Baustein und Prüfgrenze. Hinweise auf offene Issues stammen aus deren öffentlichen Originalen; keine Einreichung oder Zustimmung der Betreiber wird behauptet. Lizenz und Beitragsvereinbarung sind vor einer tatsächlichen Einreichung separat zu beachten. Dennis Christian Großer · [ORCID](https://orcid.org/0009-0001-0727-9505) · GroTeck Hausmeisterservice / KiBi Spezial · KI-Unterstützung durch Navi.
+
+
+## 02.01.2027 – unabhängige Gegenprüfung zu Anthropic formal-math #73
+
+[Vorhandener Korrekturvorschlag #74](https://github.com/anthropics/formal-math/pull/74) von enqiang; bestehender Fix bleibt dessen Beitrag. GroTecks eigener unabhängiger Prüfzweig [Bericht und 20 Regressionen](https://github.com/dcgrosi/formal-math/blob/5660752c0fd3c9737178b8b46ba97fcfabc22c8f/GROTECK-PRUEFUNG/issue-73/README.md): exakter Bash-Selector in synthetischen Git-Fixtures, Original 16/20, PR #74 20/20, 8→4 Jobs bei doppelter Split-Projektwahl; keine volle Lean-/CI-Ausführung und keine Upstream-Einreichung. [Aktualisierte Knotenkarte](https://github.com/dcgrosi/formal-math/blob/d34af6d35c03e87f4d5ab5e4c4b923107477c61f/GROTECK-KLEINKNOTEN.json). Dennis Christian Großer / Navi (KI-Unterstützung); keine Mitautorenschaft am bestehenden Fix beansprucht.
