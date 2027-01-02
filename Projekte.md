@@ -6,11 +6,11 @@ Am **01.09.2026** gründete Dennis C. Großer den [GroTeck Hausmeisterservice](h
 
 ## Aktueller Forschungsnachweis · 02.01.2027
 
-**894 öffentlich einsehbare Lean-Satzdeklarationen** (774 im aktiven GroTeckMathe-Hauptbestand und 120 weitere geprüfte öffentliche Quell-Deklarationen, einschließlich Korrekturfassungen). Die historische Zählbasis von 898 bleibt dokumentiert. Die 172 gemeinsam geprüften Deklarationen im älteren Lean-Prüfverbund sind ein Teilbestand, nicht die Gesamtzahl. Forschungsimpulse Dennis Christian Großer; Formalisierung, Gegenprüfung und Dokumentation mit KI-Unterstützung. Keine 894 unabhängigen Entdeckungen oder gelösten Weltprobleme; unabhängige fachliche Begutachtung und Neuheitsprüfung offen.
+**949 öffentlich einsehbare Lean-Satzdeklarationen** (829 aktiv in 71 Lean-Dateien, 120 archivierte Quell-Deklarationen, einschließlich Korrekturfassungen; Archivstatus ist keine neue Abnahme). Historische Zählstände 894 (774+120) und 898 bleiben dokumentiert. [Stand nach PR #100](https://github.com/dcgrosi/GroTeckMathe/commit/083e10b1a571d07789a46fb24f0a633abbf6183f). Die 172 gemeinsam geprüften Deklarationen im älteren Lean-Prüfverbund sind ein Teilbestand, nicht die Gesamtzahl. Forschungsimpulse Dennis Christian Großer; Formalisierung, Gegenprüfung und Dokumentation mit KI-Unterstützung. Keine 949 unabhängigen Entdeckungen oder gelösten Weltprobleme; unabhängige fachliche Begutachtung und Neuheitsprüfung offen.
 
 [Gesamtübersicht und Prüfstatus](https://github.com/dcgrosi/GroTeckMathe/blob/main/Forschungsverbund/Veroeffentlichungen/Satzbestand-0101.md) · [120 einzeln verlinkte Zusatzdeklarationen mit Originalquellen](https://github.com/dcgrosi/GroTeckMathe/blob/14826da94fe9ac98e3d1751cc0712cec0d8ae23a/Forschungsverbund/Veroeffentlichungen/Referenzquellen-0201/README.md) · [ORCID](https://orcid.org/0009-0001-0727-9505).
 
-**Research status:** 894 publicly visible Lean source declarations, including corrected variants, not independent discoveries; the historical 172-declaration verification run is a subset. AI-assisted formalization and documentation; independent human review and novelty assessment pending.
+**Research status:** 949 publicly visible Lean source declarations (829 active in 71 files + 120 archived; archival status does not imply a new verification), historical counts 894 and 898 preserved, corrected variants included, not independent discoveries; the historical 172-declaration verification run is a subset. AI-assisted formalization and documentation; independent human review and novelty assessment pending.
 
 ## Ein Beispiel aus dem Hausflur
 
