@@ -253,3 +253,6 @@ GroTeck KiBi Spezial · Dennis Christian Großer · KI-Unterstützung transparen
 ### AlphaProof und DeepSeek – Gegenprüfung 02.01.2027
 - [AlphaProof #5 Provenienzregister](https://github.com/dcgrosi/alphaproof-nexus-results/blob/0a7fa181fe69adfbeede002aa1987fed2c06d2e8/GROTECK-PRUEFUNG/issue-5/README.md): 16 Deklarationen, 14 Zielkörper statisch sichtbar, kein neuer Lean-Lauf.
 - [DeepSeek #13/#11 Reproduzierbarkeitszettel](https://github.com/dcgrosi/DeepSeek-Prover-V2/blob/f4f1b8e11a931eee69d880b4391fc4f044071735/GROTECK-PRUEFUNG/issues-13-11/README.md): Originalquellen, bekannte Parameter und fehlende Benchmark-Pins; kein Modelllauf.
+
+
+- [OpenAI math QuasiRiemann Comparator – Quellengegenprüfung](https://github.com/dcgrosi/math/blob/5a49d5b4e953866a8824d97c7978f27bd645fbcd/GROTECK-PRUEFUNG/QuasiRiemann/README.md): textgleiche Satzsignatur und Beweispfad, kein neuer Lean-Lauf, kein Fehler behauptet.
