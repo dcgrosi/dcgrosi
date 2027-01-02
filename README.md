@@ -1,6 +1,24 @@
 31.12.2026	GroTeck Hausservice	 (KI-Unterstützung)	GroTeck	dcgrosi
 
-# GroTeck Hausservice
+# GroTeck Hausmeisterservice
+
+Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · [GroTeck Hausmeisterservice](https://groteck.de/) / KiBi Spezial.
+
+Von der Glühbirne bis zur KI-Architektur. Ein Mann für alles. Dennis Christian Großer, Metallbauer Fachrichtung Metallgestaltung (Schmied/Metallgestalter). Am 01.09.2026 gegründet; Hausmeisterservice als betrieblicher Ursprung, KiBi Spezial als Entwicklungsbereich.
+
+**Sichtbarkeit:** öffentlich · **Prüfstatus:** Öffentliches persönliches Projektprofil; Forschungsberichte mit Modellprüfungen, keine unabhängige Begutachtung oder allgemeine Millennium-Lösung.
+
+## KiBi Spezial – Mitmachen und ausprobieren
+
+Vom Hausmeisterservice zur eigenen Forschung und Entwicklung. Drei direkte Einstiege:
+
+- **[Mathematik nachprüfen](https://github.com/dcgrosi/GroTeckMathe/blob/main/Nachpruefen.md)** – Formeln, Lean-Beweise und Prüfberichte selbst nachvollziehen.
+- **[Eigene KI ausprobieren](https://github.com/dcgrosi/GroTeck-Die-Deutsche-KI/blob/main/Lokal/README.md)** – den lokalen Wissens- und Zettelkasten-Testknoten nutzen; Entwicklungsstand und Grenzen beachten.
+- **[Anderen Projekten helfen](Projekte.md#externe-open-source-beiträge--geprüfte-nachweise)** – Beiträge, Zusammenarbeit und nachvollziehbare Verbesserungen an Open-Source-Projekten.
+
+[Hausmeisterservice und Leistungen](https://groteck.de/) · [Alle Projekte](Projekte.md) · [Bücher, Wissen und Märchen](Projekte.md#öffentliche-wissensbibliothek-auf-notebooklm)
+
+**In English:** GroTeck Hausmeisterservice is the business origin; KiBi Spezial is its development area. [Verify the mathematics](https://github.com/dcgrosi/GroTeckMathe/blob/main/Nachpruefen.md), [try the local AI test node](https://github.com/dcgrosi/GroTeck-Die-Deutsche-KI/blob/main/Lokal/README.md), or [help other open-source projects](Projekte.md#externe-open-source-beiträge--geprüfte-nachweise). The test projects are not production-ready products unless expressly stated.
 
 ## Forschung / Research · aktueller Stand 02.01.2027
 
@@ -64,12 +82,6 @@ Ein Beispiel für GroTecks Zwillingsübersetzung: sinngemäß, im Kontext, mit [
 
 
 ![GroTeck – dcgrosi](GroTeck-Vorschau.png)
-
-Dennis Christian Großer · [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505) · [GroTeck Hausmeisterservice](https://groteck.de/) / KiBi Spezial.
-
-Von der Glühbirne bis zur KI-Architektur. Ein Mann für alles. Dennis Christian Großer, Metallbauer Fachrichtung Metallgestaltung (Schmied/Metallgestalter). Am 01.09.2026 gegründet; Hausmeisterservice als betrieblicher Ursprung, KiBi Spezial als Entwicklungsbereich.
-
-**Sichtbarkeit:** öffentlich · **Prüfstatus:** Öffentliches persönliches Projektprofil; Forschungsberichte mit Modellprüfungen, keine unabhängige Begutachtung oder allgemeine Millennium-Lösung.
 
 ## Einstieg
 
